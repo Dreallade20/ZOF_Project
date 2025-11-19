@@ -1,6 +1,6 @@
 Name: Akinlade David Adejare
 Matric Number: 22CG031825
-Live URL: [Your deployed application URL]
-GitHub Repository: [Your GitHub repository URL]
+Live URL: https://zof-project-sa73.onrender.com
+GitHub Repository: https://github.com/Dreallade20/ZOF_Project
 
 
